@@ -1,5 +1,5 @@
 import { Link } from "expo-router";
-import { View } from "react-native";
+import { Text, View } from "react-native";
 
 export default function Index() {
   return (
@@ -10,7 +10,11 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Link href="/storybook">Open Storybook</Link>
+      {process.env.EXPO_PUBLIC_ENVIRONMENT === "storybook" ? (
+        <Link href="/storybook">Open Storybook</Link>
+      ) : (
+        <Text>App is not running storybook</Text>
+      )}
     </View>
   );
 }
