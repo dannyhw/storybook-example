@@ -37,6 +37,19 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f5ea2157-f9ce-4eec-a475-c6158cedd037"
+      }
+    },
+    "owner": "react-native-storybook",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f5ea2157-f9ce-4eec-a475-c6158cedd037"
     }
   }
 }

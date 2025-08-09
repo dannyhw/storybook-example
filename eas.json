@@ -1,0 +1,66 @@
+{
+  "cli": {
+    "version": ">= 16.17.4",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development",
+      "env": {
+        "EXPO_PUBLIC_ENVIRONMENT": "development"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "channel": "preview",
+      "env": {
+        "EXPO_PUBLIC_ENVIRONMENT": "preview"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "channel": "production",
+      "env": {
+        "EXPO_PUBLIC_ENVIRONMENT": "production"
+      }
+    },
+    "storybook": {
+      "distribution": "store",
+      "channel": "storybook",
+      "autoIncrement": true,
+      "ios": {
+        "simulator": false
+      },
+      "env": {
+        "EXPO_PUBLIC_ENVIRONMENT": "storybook"
+      }
+    },
+    "storybook-internal": {
+      "extends": "storybook",
+      "distribution": "internal",
+      "android": { "buildType": "apk" }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appName": "Expo App",
+        "bundleIdentifier": "com.dannyhw.expoapp"
+      },
+      "android": {
+        "applicationId": "com.dannyhw.expoapp"
+      }
+    },
+    "storybook": {
+      "ios": {
+        "bundleIdentifier": "com.dannyhw.expoapp.storybook",
+        "appName": "Expo Storybook"
+      },
+      "android": {
+        "applicationId": "com.dannyhw.expoapp.storybook"
+      }
+    }
+  }
+}
